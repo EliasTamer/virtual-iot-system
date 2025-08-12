@@ -1,0 +1,24 @@
+{
+  "name": "virtual-iot-system",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build" : "tsc",
+    "dev": "ts-node src/index.ts",
+    "watch" : "tsc --watch" ,
+    "start": "npm run build && node dist/index.js"
+
+  },
+  "dependencies": {
+    "mqtt": "^5.13.2",
+    "systeminformation": "^5.27.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.13",
+    "ts-node": "^10.9.2"
+  }
+}
